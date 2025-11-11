@@ -1,0 +1,11 @@
+:root {
+    --vp-c-brand-1: var(--chris-color-primary);
+    --vp-c-brand-2: var(--chris-color-primary-light-3);
+    --vp-c-brand-3: var(--chris-color-primary-light-5);
+    /*--vp-c-brand-soft: var(--chris-color-primary-light-7);*/
+}
+
+/* 重置 reset.css , 适配暗黑模式 */
+body, h1, h2, h3, h4, h5, p {
+    color: var(--vp-c-text-1);
+}

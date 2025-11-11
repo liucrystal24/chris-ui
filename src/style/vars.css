@@ -1,0 +1,73 @@
+:root {
+    /* colors */
+    --chris-color-white: #ffffff;
+    --chris-color-black: #000000;
+    --colors: (
+    primary: #409eff,
+    success: #67c23a,
+    warning: #e6a23c,
+    danger: #f56c6c,
+    info: #909399
+);
+
+    @each $val, $color in var(--colors) {
+        --chris-color-$(val): $(color);
+        @for $i from 3 to 9 by 2 {
+            --chris-color-$(val)-light-$(i): mix(#fff, $(color), .$(i))
+        }
+        --chris-color-$(val)-light-8: mix(#fff, $(color), .8);
+        --chris-color-$(val)-dark-2: mix(#000, $(color), .2);
+    }
+
+    --chris-bg-color: #ffffff;
+    --chris-bg-color-page: #f2f3f5;
+    --chris-bg-color-overlay: #ffffff;
+    --chris-text-color-primary: #303133;
+    --chris-text-color-regular: #606266;
+    --chris-text-color-secondary: #909399;
+    --chris-text-color-placeholder: #a8abb2;
+    --chris-text-color-disabled: #c0c4cc;
+    --chris-border-color: #dcdfe6;
+    --chris-border-color-light: #e4e7ed;
+    --chris-border-color-lighter: #ebeef5;
+    --chris-border-color-extra-light: #f2f6fc;
+    --chris-border-color-dark: #d4d7de;
+    --chris-border-color-darker: #cdd0d6;
+    --chris-fill-color: #f0f2f5;
+    --chris-fill-color-light: #f5f7fa;
+    --chris-fill-color-lighter: #fafafa;
+    --chris-fill-color-extra-light: #fafcff;
+    --chris-fill-color-dark: #ebedf0;
+    --chris-fill-color-darker: #e6e8eb;
+    --chris-fill-color-blank: #ffffff;
+
+    /* border */
+    --chris-border-width: 1px;
+    --chris-border-style: solid;
+    --chris-border-color-hover: var(--chris-text-color-disabled);
+    --chris-border: var(--chris-border-width) var(--chris-border-style) var(--chris-border-color);
+    --chris-border-radius-base: 4px;
+    --chris-border-radius-small: 2px;
+    --chris-border-radius-round: 20px;
+    --chris-border-radius-circle: 100%;
+
+    /*font*/
+    --chris-font-size-extra-large: 20px;
+    --chris-font-size-large: 18px;
+    --chris-font-size-medium: 16px;
+    --chris-font-size-base: 14px;
+    --chris-font-size-small: 13px;
+    --chris-font-size-extra-small: 12px;
+    --chris-font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "\5fae\8f6f\96c5\9ed1", Arial, sans-serif;
+    --chris-font-weight-primary: 500;
+
+    /*disabled*/
+    --chris-disabled-bg-color: var(--chris-fill-color-light);
+    --chris-disabled-text-color: var(--chris-text-color-placeholder);
+    --chris-disabled-border-color: var(--chris-border-color-light);
+
+    /*animation*/
+    --chris-transition-duration: .3s;
+    --chris-transition-duration-fast: .2s;
+
+}
